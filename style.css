@@ -1,0 +1,129 @@
+/* ==================================================================== */
+/* Paleta de Colores Profesional (Estilo Sephora/High-End) */
+/* ==================================================================== */
+
+/* Importación de tipografía elegante y moderna (Montserrat + Open Sans) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+:root {
+    --color-primary: #000000; /* Negro para Navbar y Texto principal */
+    --color-secondary: #C8102E; /* Magenta Vibrante para botones CTA (El "Sephora Red") */
+    --color-accent: #333333; /* Gris Oscuro para precios y detalles */
+    --color-background: #FFFFFF; /* Blanco Puro */
+}
+
+body {
+    font-family: 'Open Sans', sans-serif; /* Fuente para cuerpo de texto */
+    background-color: var(--color-background);
+    color: var(--color-primary);
+    padding-top: 56px; /* Espacio para el navbar fijo */
+}
+
+/* Encabezados y títulos usan la fuente más audaz */
+h1, h2, h3, h4, h5 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-primary);
+}
+
+/* Clases de utilidad para el estilo profesional */
+.text-primary { color: var(--color-primary) !important; }
+.text-secondary { color: var(--color-secondary) !important; }
+.bg-primary-custom { background-color: var(--color-primary) !important; }
+
+/* Botón de pago final: Negro Intenso */
+.btn-success-custom, .bg-success-custom {
+    background-color: var(--color-primary) !important; 
+    border-color: var(--color-primary) !important;
+    color: #FFFFFF !important;
+}
+.btn-success-custom:hover {
+    background-color: var(--color-accent) !important;
+    border-color: var(--color-accent) !important;
+}
+
+
+/* ==================================================================== */
+/* NAVBAR Y BOTÓN CARRITO */
+/* ==================================================================== */
+
+.navbar {
+    background-color: var(--color-background) !important; /* Navbar Blanco Limpio */
+    border-bottom: 1px solid #eeeeee; /* Línea sutil de separación */
+}
+
+/* Botón del Carrito en el Navbar (Negro) */
+.btn-cart-style {
+    background-color: var(--color-primary) !important;
+    border-color: var(--color-primary) !important;
+    color: #FFFFFF !important;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 0.5px;
+    padding: 5px 15px;
+}
+.btn-cart-style:hover {
+    background-color: var(--color-accent) !important;
+    border-color: var(--color-accent) !important;
+}
+
+/* ==================================================================== */
+/* CARDS DE PRODUCTOS */
+/* ==================================================================== */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f0f0f0; 
+    border-radius: 5px;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
+
+.card-img-top {
+    height: 250px; 
+    object-fit: contain;
+    padding: 20px;
+    background-color: #f9f9f9; 
+}
+
+/* Estilo del precio: color de acento y fuente audaz */
+.product-price {
+    color: var(--color-accent); 
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+/* Botones de acción: Magenta CTA */
+.btn-secondary,
+.btn-secondary:hover,
+#checkout-btn {
+    background-color: var(--color-secondary) !important; 
+    border-color: var(--color-secondary) !important;
+    color: #FFFFFF !important;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+.btn-secondary:hover,
+#checkout-btn:hover {
+    background-color: #A00C24 !important;
+    border-color: #A00C24 !important;
+}
+
+/* ==================================================================== */
+/* OFFCANVAS CARRITO Y CHECKOUT */
+/* ==================================================================== */
+
+#cartOffcanvas {
+    width: 400px; 
+}
+
+.offcanvas-header {
+    background-color: var(--color-primary) !important;
+    color: var(--color-background) !important;
+}
+
+#cart-total {
+    color: var(--color-secondary) !important; /* Total en Magenta */
+    font-weight: 700;
+}
